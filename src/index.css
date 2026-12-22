@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Fira Code", Menlo, Monaco, Consolas, monospace;
+
+  --color-base: var(--bg-base);
+  --color-sidebar: var(--bg-sidebar);
+  --color-header: var(--bg-header);
+  --color-tabbar: var(--bg-tabbar);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-modal: var(--bg-modal);
+  --color-input: var(--bg-input);
+  --color-subtle: var(--bg-subtle);
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+  --color-fg: var(--text-primary);
+  --color-fg-secondary: var(--text-secondary);
+  --color-fg-muted: var(--text-muted);
+  --color-accent: var(--accent);
+}
+
+:root {
+  color-scheme: light;
+  --bg-base: #f8f9fb;
+  --bg-sidebar: #f1f3f6;
+  --bg-header: #f3f5f8;
+  --bg-tabbar: #edf0f4;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-modal: #ffffff;
+  --bg-input: #f8fafc;
+  --bg-subtle: #e9edf2;
+  --border-subtle: #e2e6ed;
+  --border-strong: #cbd2dc;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --accent: #059669;
+  --scrollbar-thumb: #cbd2dc;
+  --scrollbar-thumb-hover: #9aa3b2;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --bg-base: #0c0d0f;
+  --bg-sidebar: #0e1014;
+  --bg-header: #0f1115;
+  --bg-tabbar: #0d0f13;
+  --bg-surface: #111317;
+  --bg-elevated: #15181e;
+  --bg-modal: #12151b;
+  --bg-input: #0c0d0f;
+  --bg-subtle: #181b22;
+  --border-subtle: rgba(39, 39, 42, 0.85);
+  --border-strong: rgba(63, 63, 70, 0.85);
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent: #10b981;
+  --scrollbar-thumb: #232730;
+  --scrollbar-thumb-hover: #323846;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-thumb-hover);
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
