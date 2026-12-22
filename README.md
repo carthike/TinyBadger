@@ -1,6 +1,6 @@
 # TinyBadger
 
-**TinyBadger** (`v0.6.1`) is a lightweight, local-first, open-source HTTP client (Postman alternative) built with **Tauri 2**, **Rust** (`reqwest` + `rustls-tls`, no OpenSSL), **React (TypeScript)**, and **Tailwind CSS**.
+**TinyBadger** (`v0.7.0`) is a lightweight, local-first, open-source HTTP client (Postman alternative) built with **Tauri 2**, **Rust** (`reqwest` + `rustls-tls`, no OpenSSL), **React (TypeScript)**, and **Tailwind CSS**.
 
 ## Core Principles
 
@@ -62,6 +62,19 @@ npm run tauri build
 
 Artifacts are generated under:
 - `src-tauri/target/release/bundle/macos/TinyBadger.app`
-- `src-tauri/target/release/bundle/dmg/TinyBadger_0.6.1_<arch>.dmg`
+- `src-tauri/target/release/bundle/dmg/TinyBadger_0.7.0_<arch>.dmg`
 
 The resulting `.app` and `.dmg` are ready for local distribution as-is (macOS Gatekeeper may ask users to right-click → **Open** on first launch). To distribute widely without Gatekeeper prompts, sign and notarize later by configuring your Apple Developer ID certificate and setting `APPLE_SIGNING_IDENTITY`, `APPLE_ID`, `APPLE_PASSWORD`, and `APPLE_TEAM_ID` before running `npm run tauri build`.
+
+## Releasing (GitHub Actions)
+
+TinyBadger builds installers automatically for **macOS (Apple Silicon & Intel)**, **Linux**, and **Windows** via [release.yml](.github/workflows/release.yml):
+
+1. Bump the version in `package.json`, `src-tauri/tauri.conf.json`, and `src-tauri/Cargo.toml`.
+2. Commit and push the version tag:
+   ```bash
+   git add package.json src-tauri/tauri.conf.json src-tauri/Cargo.toml
+   git commit -m "chore: release v0.7.0"
+   git tag v0.7.0 && git push origin main --tags
+   ```
+3. Review the generated **Draft Release** under GitHub **Releases**, add notes if desired, and click **Publish release**.

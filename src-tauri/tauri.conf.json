@@ -28,7 +28,7 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["dmg", "app"],
+    "targets": "all",
     "category": "DeveloperTool",
     "shortDescription": "Lightweight, local-first HTTP client",
     "longDescription": "TinyBadger is a fast, zero-cloud, local-first open-source HTTP client with Git-friendly JSON storage.",
