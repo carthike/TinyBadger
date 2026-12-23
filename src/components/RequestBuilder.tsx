@@ -266,10 +266,10 @@ export function RequestBuilder({
   };
 
   return (
-    <section className="flex min-h-0 flex-1 flex-col bg-surface">
+    <section className="@container flex min-h-0 flex-1 flex-col bg-surface">
       {/* URL Bar */}
       <div className="flex shrink-0 flex-col gap-1.5 border-b border-line px-3.5 py-2.5">
-        <div className="flex items-center gap-1.5">
+        <div className="flex min-w-0 items-center gap-1.5">
           <div className="flex min-w-0 flex-1 items-center rounded-lg border border-line bg-input transition focus-within:border-emerald-500/60">
             <select
               aria-label="HTTP Method"
@@ -325,7 +325,7 @@ export function RequestBuilder({
               ) : (
                 <Terminal className="h-3.5 w-3.5" />
               )}
-              <span className="hidden lg:inline">
+              <span className="hidden @[600px]:inline">
                 {copiedLabel ? "Copied!" : "Copy as"}
               </span>
               <ChevronDown className="h-3 w-3 opacity-70" />
@@ -431,7 +431,7 @@ export function RequestBuilder({
               className="flex h-9 items-center gap-1.5 rounded-lg border border-line bg-subtle px-2.5 text-[12px] font-medium text-fg-secondary transition hover:border-line-strong hover:text-fg"
             >
               <Bookmark className="h-3.5 w-3.5" />
-              <span className="hidden lg:inline">Save</span>
+              <span className="hidden @[600px]:inline">Save</span>
             </button>
 
             {savePopoverOpen && (
