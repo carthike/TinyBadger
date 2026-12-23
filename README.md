@@ -47,14 +47,9 @@ Grab the latest installers from [GitHub Releases](https://github.com/carthike/Ti
 
 | Platform | Formats | Notes |
 | --- | --- | --- |
-| **macOS** | `.dmg` (Apple Silicon `aarch64` & Intel `x86_64`) | Early builds are unsigned; see Gatekeeper note below. |
+| **macOS** | `.dmg` (Apple Silicon `aarch64` & Intel `x86_64`) | Signed & notarized with Apple Developer ID. |
 | **Windows** | `.exe` (NSIS) / `.msi` | Windows 10/11 |
 | **Linux** | `.AppImage` / `.deb` / `.rpm` | Built on Ubuntu 22.04 |
-
-> **macOS Gatekeeper note (unsigned early builds):** If macOS says *"TinyBadger is damaged and can't be opened"* after downloading from a browser or Slack, clear the quarantine attribute once after moving it to `/Applications`:
-> ```bash
-> xattr -cr /Applications/TinyBadger.app
-> ```
 
 ---
 
