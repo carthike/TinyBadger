@@ -91,11 +91,11 @@ pub struct HttpClientState {
 impl HttpClientState {
     pub fn new() -> Result<Self, String> {
         let client = Client::builder()
-            .user_agent("TinyBadger/0.7.0")
+            .user_agent(concat!("TinyBadger/", env!("CARGO_PKG_VERSION")))
             .build()
             .map_err(|err| format!("Failed to build HTTP client: {err}"))?;
         let insecure_client = Client::builder()
-            .user_agent("TinyBadger/0.7.0")
+            .user_agent(concat!("TinyBadger/", env!("CARGO_PKG_VERSION")))
             .danger_accept_invalid_certs(true)
             .build()
             .ok();
@@ -118,7 +118,7 @@ impl HttpClientState {
                 return Ok(client.clone());
             }
             return Client::builder()
-                .user_agent("TinyBadger/0.7.0")
+                .user_agent(concat!("TinyBadger/", env!("CARGO_PKG_VERSION")))
                 .build()
                 .map_err(|err| format!("Failed to initialize HTTP client: {err}"));
         }
@@ -127,7 +127,7 @@ impl HttpClientState {
             return Ok(client.clone());
         }
         Client::builder()
-            .user_agent("TinyBadger/0.7.0")
+            .user_agent(concat!("TinyBadger/", env!("CARGO_PKG_VERSION")))
             .danger_accept_invalid_certs(true)
             .build()
             .map_err(|err| format!("Failed to initialize insecure HTTP client: {err}"))

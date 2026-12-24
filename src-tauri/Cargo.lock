@@ -3451,7 +3451,7 @@ dependencies = [
 
 [[package]]
 name = "tinybadger"
-version = "0.7.0"
+version = "0.7.1"
 dependencies = [
  "reqwest 0.12.28",
  "serde",

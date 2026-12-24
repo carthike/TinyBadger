@@ -1,6 +1,6 @@
 [package]
 name = "tinybadger"
-version = "0.7.0"
+version = "0.7.1"
 description = "Lightweight, local-first, open-source HTTP client"
 authors = ["TinyBadger Contributors"]
 edition = "2021"

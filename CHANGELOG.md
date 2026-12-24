@@ -2,6 +2,11 @@
 
 All notable changes to **TinyBadger** are documented in this file.
 
+## [v0.7.1] - 2026-12-24
+
+### Added
+- **AppImage update metadata & `.zsync` delta updates** (`scripts/repack-appimage.sh`, `.github/workflows/release.yml`): Linux x86_64 AppImages are now repackaged with `X-AppImage-*` desktop entry fields (version read dynamically from `tauri.conf.json`), embedded `gh-releases-zsync` update info via `appimagetool -n -u`, and a companion `.AppImage.zsync` release artifact for `AppImageUpdate` / `AppManager` (#1).
+
 ## [v0.7.0] - 2026-12-22
 
 ### Added

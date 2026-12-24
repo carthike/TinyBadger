@@ -1,7 +1,7 @@
 {
   "name": "tinybadger",
   "private": true,
-  "version": "0.7.0",
+  "version": "0.7.1",
   "type": "module",
   "description": "Lightweight, local-first, open-source HTTP client",
   "scripts": {

@@ -6,7 +6,7 @@
   <p><strong>A fast, local-first, zero-cloud API client built with Tauri 2, Rust, and React.</strong></p>
 
   <p>
-    <a href="https://github.com/carthike/TinyBadger/releases/latest">Download v0.7.0</a> ·
+    <a href="https://github.com/carthike/TinyBadger/releases/latest">Download v0.7.1</a> ·
     <a href="#headless-cli-ci--terminal">Headless CLI</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
     <a href="CONTRIBUTING.md">Contributing</a> ·
@@ -103,7 +103,7 @@ npm run tauri build
 
 macOS release artifacts are written to:
 - `src-tauri/target/release/bundle/macos/TinyBadger.app`
-- `src-tauri/target/release/bundle/dmg/TinyBadger_0.7.0_<arch>.dmg`
+- `src-tauri/target/release/bundle/dmg/TinyBadger_0.7.1_<arch>.dmg`
 
 ---
 
